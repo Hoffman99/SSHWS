@@ -27,14 +27,14 @@ Proyecto integrador de la experiencia educativa **Programación en Red**, Facult
 
 ```text
 NETmonitor/
-├─ orquestador/
+├─ Orquestadores/
 │  ├─ chatbot.py                  # Interfaz de Telegram
 │  ├─ Cliente.py                  # Cliente TCP/TLS y catálogo
 │  ├─ firewall.py                 # Validación de solicitudes
 │  ├─ ignore.example.py           # Plantilla de configuración del bot
 │  ├─ conf_server.conf.example    # Plantilla del catálogo
 │  └─ requirements.txt             # Dependencias de Python
-├─ agentes/
+├─ Agentes/
 │  ├─ Servidor.py                  # Servicio de consultas de diagnóstico
 │  ├─ instalar_servidor.sh         # Preparación de una instancia local
 │  ├─ generar_certificado.sh       # Generación de certificado y llave
