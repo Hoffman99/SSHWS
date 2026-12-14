@@ -1,0 +1,15 @@
+# Ejemplo de unidad de usuario (sin privilegios administrativos).
+# Ajustar la ruta al directorio del repositorio antes de utilizarla.
+[Unit]
+Description=NETmonitor - agente de diagnóstico
+After=network.target
+
+[Service]
+WorkingDirectory=%h/NETmonitor/agentes
+ExecStart=/usr/bin/python3 %h/NETmonitor/agentes/Servidor.py
+Restart=on-failure
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target
